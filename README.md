@@ -8,7 +8,7 @@ Click anywhere on the canvas to draw a brown colored rectangle position.
 
 Assets
 File Source
-`https://www.pngmart.com/image/694127` Created by Unknown User
+`https://www.pngmart.com/image/694127` Created by Unknown User [1]
 
 References
-N/A
+[1] Anon. 2024. Jenga, stacking, tower, fun, strategy png. (December 2024). Retrieved May 20, 2026 from https://www.pngmart.com/image/694127
