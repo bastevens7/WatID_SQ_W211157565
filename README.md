@@ -1,4 +1,4 @@
-# Project Title: Jenga Tower
+# Week 1 Example 1: Images and Shapes
 
 ## Setup and Interaction Instructions
 To run the sketch locally, open `index.html` in Google Chrome. No additional setup is required.
